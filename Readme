@@ -1,0 +1,61 @@
+# Student Management System (C# Console App)
+
+## 📖 Overview
+A simple **C# console-based Student Management System** built to practice **Object-Oriented Programming (OOP)** concepts and **file handling**.
+
+This project allows users to:
+- Add new students with their ID, name, and age
+- Record multiple grades per student
+- View all students with their average grade
+- Save and load data automatically from a text file
+
+---
+
+## 🧩 Features
+- **Encapsulation**: Properties and data hiding
+- **Inheritance**: `Student` inherits from `Person`
+- **File Handling**: Save and load student data to `students.txt`
+- **User-friendly console menu**
+
+---
+
+## 🛠️ Technologies
+- Language: **C#**
+- Framework: **.NET 6**
+- Type: **Console Application**
+
+---
+
+## ▶️ How to Run
+1. Open the project in **Visual Studio** or **VS Code**.
+2. Build the project.
+3. Run the program.
+4. Follow the menu instructions:
+   - 1️⃣ Add Student
+   - 2️⃣ Show All Students
+   - 3️⃣ Save & Exit
+
+---
+
+## 💾 File Format
+Student data is stored in a text file (`students.txt`) as:
+```
+ID,Name,Age,Grade1;Grade2;Grade3
+```
+
+Example:
+```
+1,Ahmed,20,90;80;85
+```
+
+---
+
+## 🚀 Future Improvements
+- Add search & delete functionality
+- Implement GPA calculation
+- Add data validation for inputs
+- Use JSON or database for storage
+
+---
+
+👨‍💻 Developed by **Ahmed Mahmoud** — Practice project for mastering OOP and file handling in C#.
